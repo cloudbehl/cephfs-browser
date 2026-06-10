@@ -2,6 +2,12 @@
 
 A modern web-based platform for managing CephFS workspaces with role-based access control, file browsing, and upload capabilities.
 
+
+
+https://github.com/user-attachments/assets/28fb42bc-bd4f-45bc-aa34-164fec5b3271
+
+
+
 ## Features
 
 - 🔐 **Role-Based Access Control** - Admin, Manager, and User roles
