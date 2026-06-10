@@ -30,7 +30,6 @@ https://github.com/user-attachments/assets/28fb42bc-bd4f-45bc-aa34-164fec5b3271
 
 1. **Extract the deployment package:**
    ```bash
-   tar -xzf cephfs-workspace-deployment.tar.gz
    cd cephfs-workspace-platform
    ```
 
